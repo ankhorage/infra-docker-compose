@@ -1,5 +1,11 @@
 # @ankhorage/docker-compose
 
+## 0.5.7
+
+### Patch Changes
+
+- e526bcd: update packages
+
 ## 0.5.6
 
 ### Patch Changes

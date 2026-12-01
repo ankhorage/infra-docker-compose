@@ -3,7 +3,7 @@
 
 # Ankhorage Docker Compose Infrastructure
 
-![license: MIT](././docs/badges/license.svg) ![npm: v0.5.6](././docs/badges/npm.svg) ![runtime: bun](././docs/badges/runtime.svg) ![typescript: strict](././docs/badges/typescript.svg) ![eslint: checked](././docs/badges/eslint.svg) ![prettier: checked](././docs/badges/prettier.svg) ![build: checked](././docs/badges/build.svg) ![tests: configured](././docs/badges/tests.svg) ![paradox: warnings](././docs/badges/docs.svg)
+![license: MIT](././docs/badges/license.svg) ![npm: v0.5.7](././docs/badges/npm.svg) ![runtime: bun](././docs/badges/runtime.svg) ![typescript: strict](././docs/badges/typescript.svg) ![eslint: checked](././docs/badges/eslint.svg) ![prettier: checked](././docs/badges/prettier.svg) ![build: checked](././docs/badges/build.svg) ![tests: configured](././docs/badges/tests.svg) ![paradox: warnings](././docs/badges/docs.svg)
 
 Adapts portable infrastructure workloads to deterministic Docker Compose projects and lifecycle operations.
 
